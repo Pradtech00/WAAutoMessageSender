@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WA Auto Message Sender</string>
+    <string name="hint_phone_number">Nomor WhatsApp (contoh: 08123456789)</string>
+    <string name="hint_message">Tulis pesan yang ingin dikirim...</string>
+    <string name="label_message_count">Jumlah Pengiriman</string>
+    <string name="label_delay">Jeda Antar Pesan (detik)</string>
+    <string name="btn_start">START</string>
+    <string name="btn_stop">STOP</string>
+    <string name="status_idle">Siap mengirim</string>
+    <string name="status_sending">Mengirim %1$d/%2$d</string>
+    <string name="status_completed">Selesai! %1$d pesan terkirim</string>
+    <string name="status_stopped">Dihentikan pada pesan ke-%1$d</string>
+    <string name="accessibility_service_description">Layanan ini digunakan untuk mengirim pesan otomatis ke WhatsApp. Aktifkan untuk menggunakan fitur auto send.</string>
+    <string name="dialog_accessibility_title">Aktifkan Accessibility Service</string>
+    <string name="dialog_accessibility_message">Untuk menggunakan fitur auto send, Anda perlu mengaktifkan Accessibility Service untuk aplikasi ini di pengaturan perangkat.</string>
+    <string name="btn_open_settings">Buka Pengaturan</string>
+    <string name="btn_cancel">Batal</string>
+    <string name="error_empty_number">Masukkan nomor WhatsApp!</string>
+    <string name="error_empty_message">Masukkan pesan!</string>
+    <string name="error_invalid_count">Jumlah pengiriman minimal 1!</string>
+    <string name="error_invalid_delay">Jeda minimal 1 detik!</string>
+    <string name="error_accessibility_not_enabled">Aktifkan Accessibility Service terlebih dahulu!</string>
+    <string name="title_settings">Pengaturan</string>
+    <string name="toast_settings_saved">Pengaturan disimpan</string>
+</resources>
